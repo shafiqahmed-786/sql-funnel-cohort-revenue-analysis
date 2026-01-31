@@ -1,0 +1,3 @@
+-- Placeholder for future validation queries
+-- Example:
+-- SELECT COUNT(*) FROM users;
